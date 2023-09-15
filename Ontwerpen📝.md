@@ -1,5 +1,8 @@
 ### Schetsen📝
 
+Een van de schetsen die wij als eerste hebben gemaakt hebben wij in het kort ons idee uitgetekend om ons idee makkelijk over te kunnen brengen binnen de squad, omdat sommige van ons ook nog niet wisten hoe playstation er uit zag en werkte heeft dit ons goed geholpen 
+
+![image](https://cdn.discordapp.com/attachments/793090681010257933/1152225996930547823/IMG_3438.jpg)
 
 ### Data Model📝
 
