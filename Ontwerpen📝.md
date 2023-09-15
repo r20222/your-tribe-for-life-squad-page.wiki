@@ -3,6 +3,9 @@
 
 ### Data Model📝
 
+Voor het data model had ik een A3 papier gepakt waarop ik alle data die ik dacht dat we nodig hadden heb genoteerd en daarbij dan gezet wat voor element/component van Prismic wij daarvoor nodig gingen hebben.
+
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856287/bf4cbfa7-10a3-4a1c-b167-58c3e33a7ebc)
 
 ### Breakdown schets📝
 
