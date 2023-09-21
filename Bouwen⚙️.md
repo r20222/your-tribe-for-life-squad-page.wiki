@@ -3,6 +3,19 @@
 We werken gezamenlijk aan Roelie's repository. Amber heeft Svelte en Prismic geïnstalleerd, dus zijn we begonnen met een goede basis. Van daaruit heeft iedereen in zijn eigen branch gewerkt.
 
 ## Amber en Nanzeen🔧
+### Amber
+Tijdens de bouwfase ben ik eigenlijk vooral bezig geweest met het database in Prismic.io opzetten en de data ophalen uit Prismic.io. Ik wilde heel graag meer leren over Prismic.io omdat ik hier voornamelijk moeite mee had tijdens het bouwen van mijn visitekaartje. 
+
+Ik heb een custom type aangemaakt genaamd 'member' waarin ik alle data komt te staan van elke student. Ik heb vervolgens deze fields toegevoegd omdat we dat willen laten zien op onze squad-page: 
+
+Ik heb de custom types ook een content relationship gegeven zodat dit op de page type getoond kan worden.
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112861033/23b48433-e09b-4632-9a7f-23635869cea8)
+
+Vervolgens heb ik een page type aangemaakt genaamd 'home' en 'squad_b'. De 'home' is voor de login pagina waar alleen ons 6 wordt laten zien, en de 'squad_b' pagina is voor de gallery waar de gehele Squad-B wordt laten zien. Zie als volgt:
+
+Ik heb gekozen voor een single type omdat we deze twee page types maar 1x gaan gebruiken.
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112861033/df202a1d-99e5-4ac9-95e2-475add312cd2)
+
 
 ## Daan🔧
 
