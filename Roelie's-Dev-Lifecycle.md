@@ -58,13 +58,44 @@ Ik kreeg als taak om de persoonlijke pagina te gaan bouwen. We waren nog niet he
 
 
 
-
-
-
-
-
-
-
 # Bouwen
-# Integrer
+
+Ik had de opdracht geforkt en had alle teamleden toegevoegd als collaborators. Het leek mij handig om met branches te werken en had voor iedereen een branch aangemaakt.
+
+Ik moet nog best wel wennen aan het werken met Svelte maar ben daar gaandeweg wel al beter in geworden. Om te beginnen heb ik in de routes een mapje genaamd personal-page aangemaakt. Hierin maakte ik het bestand '+page.svelte', hierin kon ik de persoonlijke pagina gaan maken. Omdat ik nog niet goed wist hoe ik dynamisch de data erin moest krijgen was ik gewoon begonnen met een template te maken.
+
+
+### Header
+
+Rick had een mooie header gemaakt die ik vervolgens met de volgende code erin kon zetten:
+
+```HTML
+<script>
+    import Header from '$lib/components/Headerhome.svelte'
+</script>
+
+<Header />
+```
+
+### :global()
+
+In svelte kan je de :global() selector gebruiken. Ik heb dit gebruikt om de html en body aan te spreken omdat er in mijn lokale bestand geen html of body tags stonden.
+
+```HTML
+   :global(html){
+        background-color: #1F1F1F;
+        color:white;
+        overflow-x: hidden;
+        font-family: 'Open Sans';
+        background: url('/bg-home.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    :global(body){
+        margin:0rem;
+        padding:0rem; 
+    }
+```
+
+# Integren
 # Testen
