@@ -97,7 +97,7 @@ In svelte kan je de :global() selector gebruiken. Ik heb dit gebruikt om de html
     }
 ```
 
-## Slugs en dynamisch laden van code
+## Slugs en dynamisch laden van data
 
 Nadat ik de template af had moest ik even wachten totdat de gallery pagina af was voordat ik de data dynamisch in kon laden. Ik wist zelf nog niet goed hoe ik dit in Svelte voor elkaar kon krijgen dat wanneer je in de gallery op iemand drukt dat alleen die persoon geladen wordt in de persoonlijke pagina.
 Rick wist dit wel en heeft mij hier goed mee geholpen. 
