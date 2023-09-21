@@ -163,3 +163,5 @@ Omdat ik de repository had geforked en iedereen in deze repo werkt kon alleen ik
 Bekijk hier de live website: [squadpage](https://your-tribe-for-life-squad-page-smoky.vercel.app/)
 
 # Testen
+
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/c2b67182-7bd6-4094-ba12-b4eb44bdd32c)
