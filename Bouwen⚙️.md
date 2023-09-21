@@ -13,9 +13,22 @@ Ik heb de custom types ook een content relationship gegeven zodat dit op de page
 
 Vervolgens heb ik een page type aangemaakt genaamd 'home' en 'squad_b'. De 'home' is voor de login pagina waar alleen ons 6 wordt laten zien, en de 'squad_b' pagina is voor de gallery waar de gehele Squad-B wordt laten zien. Zie als volgt:
 
-Ik heb gekozen voor een single type omdat we deze twee page types maar 1x gaan gebruiken.
+Ik heb gekozen voor een single type omdat we deze twee page types, maar 1x gaan gebruiken.
 ![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112861033/df202a1d-99e5-4ac9-95e2-475add312cd2)
 
+In de database zelf heb ik dus een member aan kunnen maken waarin ik alle velden in heb kunnen vullen:
+
+Ik heb elke member een uniek UID gegeven waar ik ook de juiste data heb ingevuld die we dan op de squadpage kunnen vertonen
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112861033/5de7356b-c5d0-41e6-a2ac-6e229913d2f9)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112861033/440ffeb5-5024-42fb-8e82-8a79d34e27bc)
+
+Door gebruik te maken van slices en die ook een UID te geven, heb ik members kunnen toevoegen aan de home en aan squad-b
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112861033/6b9b2bf0-e84e-4d7d-99ce-3176e92c416f)
+
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112861033/29a1b473-c6b6-448c-bd7a-6a33fc7eed45)
+
+
+### Nazneen
 
 ## Daan🔧
 
