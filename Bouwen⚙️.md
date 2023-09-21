@@ -93,4 +93,6 @@ Daarnaast had ik Zenit geholpen om haar code vanuit haar eigen code mapje over t
 
 ## Roelie🔧
 
+[Bouwen Roelie](https://github.com/r20222/your-tribe-for-life-squad-page/wiki/Roelie's-Dev-Lifecycle#bouwen)
+
 ## Zenit🔧
