@@ -65,6 +65,9 @@ Communicatie vinnen teams en hoe wij het project zijn begonnen.
 
 ### Rick: 
 We hadden aan het begin betere planning moeten maken met bijvoorbeeld een tijd wanneer bepaalde onderdelen van de website af moesten. dit had handig geweest aangezien sommige mensen afhankelijk waren van andere met bepaalde taken dus dan was het handig geweest om te weten wanneer hun klaar waren zodat je wist wanneer jij kon gaan beginnen met coderen.
+
+Ik zou de volgende keer vooral gebruik willen maken van style linting omdat je dan in elk CSS bestand een vaste volgorde hebt en je de styling van de pagina beter kan lezen.
+
 ### Zenit: 
 Taakverdeling, Standups en deadlines.
 ### Amber: 
