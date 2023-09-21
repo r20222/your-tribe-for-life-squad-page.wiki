@@ -79,7 +79,7 @@ Rick had een mooie header gemaakt die ik vervolgens met de volgende code erin ko
 
 ### :global()
 
-In svelte kan je de :global() selector gebruiken. Ik heb dit gebruikt om de html en body aan te spreken omdat er in mijn lokale bestand geen html of body tags stonden.
+In svelte kan je de :global() selector gebruiken. Ik heb dit gebruikt om de html en body aan te spreken omdat er in mijn bestand geen html of body tags stonden.
 
 ```HTML
    :global(html){
@@ -95,6 +95,65 @@ In svelte kan je de :global() selector gebruiken. Ik heb dit gebruikt om de html
         margin:0rem;
         padding:0rem; 
     }
+```
+
+## Slugs en dynamisch laden van code
+
+Nadat ik de template af had moest ik even wachten totdat de gallery pagina af was voordat ik de data dynamisch in kon laden. Ik wist zelf nog niet goed hoe ik dit in Svelte voor elkaar kon krijgen dat wanneer je in de gallery op iemand drukt dat alleen die persoon geladen wordt in de persoonlijke pagina.
+Rick wist dit wel en heeft mij hier goed mee geholpen. 
+
+Het is belangrijk om in de gallery pagina de profielen te omringen met een anchor link. In deze link geef je een slug mee `<a href="/gallery/{item.squad_b.uid}">`. Bekijk de onderstaande code:
+
+```HMTL
+                <a href="/gallery/{item.squad_b.uid}">
+			<article class="profile">
+				<h1 class="name">{item.squad_b.data.name}</h1>
+			</article>
+		</a>
+```
+
+Door de slug mee te geven zie je die persoonsnaam in de adresbalk achter gallery verschijnen.
+
+Daarna maak je een `[slug]` mapje in de gallery map.
+
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/005b62dd-55a9-4b77-8823-d44d335487ca)
+
+En hierin maak je een `+page.server.js` pagina met de volgende code:
+
+```JS
+import { createClient } from '$lib/prismicio';
+
+export async function load({ params }) {
+  const { slug } = params; // Haal de slug op uit de URL
+
+  const client = createClient(); // Pas eventueel de clientconfiguratie aan zoals nodig
+
+  // Haal de gegevens van de specifieke "member" op basis van de slug
+  const document = await client.getByUID('member', slug);
+
+  if (!document) {
+    // Als er geen overeenkomende "member" is gevonden, kun je een foutafhandeling doen
+    return {
+      status: 404,
+      error: 'Member not found',
+    };
+  }
+
+  return document.data
+}
+```
+
+En in de slug map zet ik in de `+page.svelte` de template die ik gemaakt heb. In mijn template kon ik daarna dynamisch de data ophalen. Bekijk de volgende code:
+
+```HTML
+<picture class="image-personal-page">
+            <img src="{data.picture.url}" alt="{data.picture.alt}" title="{data.picture.alt}">
+        </picture>
+        
+        <article class="name-squad">
+            <h1>{data.name}</h1>
+            <p class="squad">Squad B</p>
+        </article>
 ```
 
 # Integren
