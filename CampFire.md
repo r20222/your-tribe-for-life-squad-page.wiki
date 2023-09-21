@@ -31,7 +31,7 @@ Er zijn wel wat dingen die ik met Sveltekit heb geleerd maar er heb het gevoel d
 ## Volgende keer beter als team
 
 ### Rick: 
-Beter plannen wanneer bepaalde dingen af zouden kunnen zijn & kijken of we meer code conventies zouden kunnen maken tussen elkaar.
+Beter plannen wanneer bepaalde dingen af zouden kunnen zijn & kijken of we meer code conventies afspraken zouden kunnen maken tussen elkaar waardoor er meer overzicht onstaat in de code en het ook een mooiere layout krijgt waardoor het dan weer beter leesbaar is voor andere developers.
 ### Zenit: 
 Beter tijd plannen en wekelijks een standup hebben.
 ### Amber: 
