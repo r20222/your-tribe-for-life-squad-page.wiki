@@ -27,6 +27,29 @@ Door gebruik te maken van slices en die ook een UID te geven, heb ik members kun
 
 ![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112861033/29a1b473-c6b6-448c-bd7a-6a33fc7eed45)
 
+Uiteindelijk heb ik met code de data kunnen ophalen uit de database van Prismic.io:
+
+Wat er gebeurd in de code is dat een lijst wordt weergegeven waarbij elke item informatie bevat over een member uit squad-b. Voor elk item wordt een hyperlink gemaakt naar een detailpagina met een UID voor dat specifieke lid. Als er een profielfoto beschikbaar is wat wordt gecontroleerd met {#if item.squad_b.data.picture}, wordt deze weergegeven met de opgegeven breedte en hoogte.
+```svelte
+<section class="squad">
+	{#each data.slices[0].items as item}
+		<a href="/gallery/{item.squad_b.uid}">
+			<article class="profile">
+				{#if item.squad_b.data.picture}
+					<img
+						src={item.squad_b.data.picture.url}
+						alt="Profile picture of Squad B"
+						width="200"
+						height="200"
+					/>
+				{/if}
+
+				<h1 class="name">{item.squad_b.data.name}</h1>
+			</article>
+		</a>
+	{/each}
+</section>
+```
 
 ### Nazneen
 
