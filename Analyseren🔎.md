@@ -5,7 +5,7 @@
 
 ## Teamcanvas
 
-<img width="833" alt="Schermafbeelding 2023-09-13 om 15 57 19" src="https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856019/29dee71d-9db4-4e31-b7dc-62cd41b1fb6f">
+<img width="833" alt="Schermafbeelding 2023-09-13 om 15 57 19" src="https://github.com/r20222/your-tribe-for-life-squad-page/assets/112861033/c456c1c6-d9fe-44e0-8a06-e0738638f722">
 
 
 ## Taken verdeling
