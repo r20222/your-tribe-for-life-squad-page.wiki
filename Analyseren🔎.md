@@ -12,6 +12,8 @@
 
 **Amber/Nazneen:** Galerij waar alle members zichtbaar zijn.
 
+**Amber:** Prismic database opezetten waar alle members in komen te staan
+
 **Daan/Rick:** Homepage.
 
 **Roelie:** Persoonlijke pagina van een member.
