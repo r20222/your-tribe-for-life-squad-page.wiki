@@ -10,8 +10,6 @@ Voor het data model had ik een A3 papier gepakt waarop ik alle data die ik dacht
 
 ![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856287/bf4cbfa7-10a3-4a1c-b167-58c3e33a7ebc)
 
-### Breakdown schets📝
-
 
 ### Figma Schets📝
 
@@ -35,10 +33,4 @@ Voor het data model had ik een A3 papier gepakt waarop ik alle data die ik dacht
 
 <img width="459" alt="Schermafbeelding 2023-09-13 om 16 29 20" src="https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856019/9403dbe0-9282-48bb-8700-0450f4ad8a9d">
 
-### Zero State📝
 
-
-### Loading State📝
-
-
-### Error State📝
