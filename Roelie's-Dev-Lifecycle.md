@@ -164,4 +164,23 @@ Bekijk hier de live website: [squadpage](https://your-tribe-for-life-squad-page-
 
 # Testen
 
-![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/c2b67182-7bd6-4094-ba12-b4eb44bdd32c)
+## lighthouse mobile personal-page
+
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/a429e828-d3c3-4d75-b82d-2a00e6447d3b)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/7e833fe3-d743-4a78-afb6-265fe2312a23)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/e6f3f87f-ece2-4d2c-8a81-15bb6e5ffac5)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/ad5858a3-0ca8-4599-9981-07e2ec2bc9b4)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/124b6f2e-7ecb-441a-a524-1054d671563c)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/7f802cd7-739f-4b69-bf95-d0ae9e1d3042)
+
+
+## lighthouse desktop personal-page
+
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/06ffaf4e-8827-4576-b858-65f0bc384d19)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/9152aeb5-3f1f-4640-93f8-8606b31ecb50)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/4c7b9faf-61a5-43a3-8a19-5787f49a9c60)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/95d4a0f3-4ad3-4161-96fa-2636bf0a5887)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/7d3467e7-16cc-413d-acdd-c4e3615167ef)
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/ada94a43-315b-411f-9fca-ee895f4d08f3)
+
+
