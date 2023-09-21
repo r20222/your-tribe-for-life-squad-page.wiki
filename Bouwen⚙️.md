@@ -96,3 +96,28 @@ Daarnaast had ik Zenit geholpen om haar code vanuit haar eigen code mapje over t
 [Bouwen Roelie](https://github.com/r20222/your-tribe-for-life-squad-page/wiki/Roelie's-Dev-Lifecycle#bouwen)
 
 ## Zenit🔧
+Ik heb de startpagina en de login pagina gemaakt.
+
+Op de startpagina zie je het PlayStation-logo. Als je erop klikt, word je doorgestuurd naar de inlogpagina. Daar kun je een van ons kiezen en vervolgens word je weer terugverwezen naar de startpagina.
+
+```html
+  <!-- Iteratie over items in 'slice' -->
+  {#each slice.items as item}
+	<a href="/home">
+	  <!-- Persoon-container -->
+	  <div class="person">
+		<!-- Profielfoto -->
+		<div style="background-image: url('{item.member.data.picture.url}');" class="circle"></div>
+		<!-- Naam van de persoon -->
+		<h1>{item.member.data.name}</h1>
+	  </div>
+	</a>
+  {/each}
+```
+
+Deze code, die ik heb gemaakt, toont een dynamische lijst met personen op een webpagina. Elk persoon wordt weergegeven met een profielfoto en een naam, en je kunt op elk van hen klikken om naar de "/home"-pagina te gaan. De inhoud van de profielfoto en de naam wordt automatisch gegenereerd op basis van de gegevens in slice.items. In essentie is dit een handige manier om een lijst met personen weer te geven en gemakkelijk gegevens toe te voegen of bij te werken zonder de code te hoeven wijzigen.
+
+```html
+<SliceZone slices={data.slices} {components} />
+```
+Deze code maakt het mogelijk om dynamische inhoud op mijn webpagina weer te geven, en ik kan de weergave van die inhoud beheren met behulp van het components-object.
