@@ -64,7 +64,7 @@ Communicatie vinnen teams en hoe wij het project zijn begonnen.
 ## Wat ging er minder goed?
 
 ### Rick: 
-Plannen van wanneer wat af moet.
+We hadden aan het begin betere planning moeten maken met bijvoorbeeld een tijd wanneer bepaalde onderdelen van de website af moesten. dit had handig geweest aangezien sommige mensen afhankelijk waren van andere met bepaalde taken dus dan was het handig geweest om te weten wanneer hun klaar waren zodat je wist wanneer jij kon gaan beginnen met coderen.
 ### Zenit: 
 Taakverdeling, Standups en deadlines.
 ### Amber: 
