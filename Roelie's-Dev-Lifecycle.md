@@ -43,6 +43,21 @@ We waren niet echt fan van de ontwerpen met FDND kleuren dus heb ik de kleuren a
 ![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/82f9d983-19b0-4509-aa95-a14241c0421d)
 
 
+## Persoonlijke pagina ontwerpen
+
+Ik kreeg als taak om de persoonlijke pagina te gaan bouwen. We waren nog niet helemaal tevreden over mijn ontwerpen voor de persoonlijke pagina, dus daarom had ik nog een ontwerp gemaakt in figma.
+ 
+### Definitieve persoonlijke pagina mobiel ontwerp
+
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/6ef945f3-62c0-43ca-ad78-564b71799c1c)
+
+
+### Definitieve persoonlijke pagina desktop ontwerp
+
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/101579892/bd51ee28-a87e-4a1b-b84b-9be8661fa429)
+
+
+
 
 
 
