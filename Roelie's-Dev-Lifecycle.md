@@ -157,4 +157,9 @@ En in de slug map zet ik in de `+page.svelte` de template die ik gemaakt heb. In
 ```
 
 # Integren
+
+Omdat ik de repository had geforked en iedereen in deze repo werkt kon alleen ik ons project integreren. Dit heb ik gedaan via Vercel. Dit ging in 1x gelijk goed. 
+
+Bekijk hier de live website: [squadpage](https://your-tribe-for-life-squad-page-smoky.vercel.app/)
+
 # Testen
