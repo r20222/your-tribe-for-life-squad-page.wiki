@@ -32,4 +32,10 @@
 
 ### Project Board🔗
 
-Als team hebben we ook een project board aangemaakt. Hierin hebben we eigenlijk alle taken per week in gezet. Als iemand een taak had gekozen, dan werd die taak aan die persoon toegewezen. We hadden ook datums aan de taken gegeven zodat iedereen weet wanneer de deadline is. Het Project Board kan je hier vinden: [Project Board](https://github.com/r20222/your-tribe-for-life-squad-page/projects?query=is%3Aopen)
+<img width="840" alt="Schermafbeelding 2023-09-22 om 10 39 01" src="https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856019/1c4b21ad-8e7e-41b2-883b-d66e9d2d4d3d">
+
+In ons project board hebben we gebruikgemaakt van de MoSCoW-methode om onze prioriteiten vast te stellen voor de verschillende functies en vereisten. Deze aanpak heeft ons geholpen om de cruciale, optionele en minder belangrijke elementen te identificeren. Bovendien hebben we Planning Poker geïntegreerd om schattingen te maken van de benodigde inspanning voor elk specifiek onderdeel. Dankzij deze methoden hebben we onze projectfocus verhelderd en realistische planningen opgesteld. Dit heeft ons in staat gesteld om de projectinspanningen op een effectievere manier te evalueren en te beheren.
+
+
+Het Project Board kan je hier vinden: [Project Board](https://github.com/r20222/your-tribe-for-life-squad-page/projects?query=is%3Aopen)
+
