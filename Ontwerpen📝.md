@@ -4,7 +4,7 @@ Een van de schetsen die wij als eerste hebben gemaakt hebben wij in het kort ons
 
 ![image](https://cdn.discordapp.com/attachments/793090681010257933/1152225996930547823/IMG_3438.jpg)
 
-### Data Model📝
+# Data Model📝
 
 Voor het data model had ik een A3 papier gepakt waarop ik alle data die ik dacht dat we nodig hadden heb genoteerd en daarbij dan gezet wat voor element/component van Prismic wij daarvoor nodig gingen hebben.
 
