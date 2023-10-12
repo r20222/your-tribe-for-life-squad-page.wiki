@@ -13,6 +13,8 @@ Als team hebben we voor het data model een A3-papier gebruikt waarop we alle ben
 
 ### Figma Schets📝
 
+Als eerst waren er schetsen uitgewerkt waarin wij de kleuren van FDND hadden gebruikt voor het design, dit vonden sommige mensen in het team mooi en andere juist niet, na een beetje overleg zijn wij uiteindelijk toch gegaan voor een beetje een donker thema en meer in de stijl van Playstation aangezien wij dit ook wouden namaken voor de squadpage en het hierdoor ook een stuk cleaner eruit kwam te zien. 
+
 **Start scherm**
 
 <img width="406" alt="Schermafbeelding 2023-09-13 om 16 25 08" src="https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856019/849ff24d-a7b2-4caa-ae06-6cfc9ee1fe60">
