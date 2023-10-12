@@ -10,7 +10,7 @@
 
 ## Taken verdeling
 
-Aan het begin van de sprint hebben wij met zijn alle de teamcanvas ingevuld en op basis van de diversiteit qua skills en kwaliteiten hebben wij een rolverdeling gemaakt met wie wat ging doen tijdens deze sprint.
+Aan het begin van de sprint hebben wij met zijn alle de teamcanvas ingevuld en op basis van de diversiteit qua skills en kwaliteiten hebben wij een rolverdeling gemaakt met wie wat ging doen tijdens deze sprint. We hebben aan het begin ook allemaal een beetje gekeken naar het design omdat iedereen een soort eigen perspectief had over wat hun inzien als ze denken aan een squadpage. Uiteindelijk hebben we verschillende schetsen gemaakt en uiteindelijk een aantal schetsen uitgewerkt in Figma.
 
 **Amber/Nazneen:** Galerij waar alle members zichtbaar zijn.
 
