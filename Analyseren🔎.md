@@ -10,6 +10,8 @@
 
 ## Taken verdeling
 
+Aan het begin van de sprint hebben wij met zijn alle de teamcanvas ingevuld en op basis van de diversiteit qua skills en kwaliteiten hebben wij een rolverdeling gemaaktm wie wat ging doen tijdens deze sprint.
+
 **Amber/Nazneen:** Galerij waar alle members zichtbaar zijn.
 
 **Amber:** Prismic database opezetten waar alle members in komen te staan
