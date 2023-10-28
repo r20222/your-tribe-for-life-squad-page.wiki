@@ -9,8 +9,7 @@ Een van de schetsen die wij als eerste hebben gemaakt hebben wij in het kort ons
 Als team hebben we voor het data model een A3-papier gebruikt waarop we alle benodigde data hebben genoteerd, samen met de specifieke elementen en componenten van Prismic die we daarvoor nodig zouden hebben. .
 
 ![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856287/bf4cbfa7-10a3-4a1c-b167-58c3e33a7ebc)
-![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856287/12dd0af5-01e7-4aec-a55a-630103392884)
-
+![image](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856287/1be32adf-f368-491e-8b1e-6f83db69d032)
 
 ### Figma Schets📝
 
