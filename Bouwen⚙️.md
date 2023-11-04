@@ -89,7 +89,11 @@ export async function load({ params }) {
 
 ### Teamgenoten geholpen
 
+### Roelie helpen met dynamic routing
+
 Toen ik klaar was met een groot gedeelte van mijn taak/pagina ben ik Zenit en Roelie gaan helpen met issues waar hun tegen aanliepen. Zo heb ik roelie bijvoorbeeld geholpen door ook bij haar een dynamische route / '[slug]' map aan te maken aangezien de gallery moest doorlinken naar een persoonlijke pagina van de studenten. Aangezien ik al wist hoe dit moest heb ik haar hier vrij snel mee kunnen helpen. 
+
+### Zenit en Nazneen helpen met overzetten van project en responsive design
 
 Daarnaast had ik Zenit geholpen om haar code vanuit haar eigen code mapje over te zetten naar ons project omdat ze daar een aantal problemen mee had zoals de images in static zetten etc. Ook heb ik Nazneen een klein beetje geholpen door haar pagina (gallery) responsive te maken aangezien zij daar geen tijd meer voor had.
 
