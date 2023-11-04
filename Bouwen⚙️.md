@@ -57,6 +57,8 @@ Wat er gebeurd in de code is dat een lijst wordt weergegeven waarbij elke item i
 
 ## Rick🔧
 
+### Dynamic routing
+
 Ik ben in de bouwfase vooral bezig geweest met het maken van de homepagina, op de homepagina moest ons groepje komen te staan waarop je dan vervolgens kon klikken om hun informatie te zien. Ik had dit eerst gedaan doormiddel van JS een 'activeIndex ' mee te geven en op basis daarvan de juiste content te laten zien, maar door feedback van Krijn over progressive enchancement wou ik eigenlijk al snel dat weghalen en een eigen pagina voor elke member maken. Ik heb dit uiteindelijk kunnen regelen door een dynamic route te maken met een '[slug]' map waardoor eigenlijk elke member dezelfde '+page.svelte' pagina gebruikte en ik niet 6x dezelfde map hoefte te kopieeren.
 
 ![mapstructuur](https://github.com/r20222/your-tribe-for-life-squad-page/assets/112856287/52c34e4b-ac22-4026-bbc2-0f1bc6836530)
