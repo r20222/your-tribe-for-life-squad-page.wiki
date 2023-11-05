@@ -55,6 +55,23 @@ Wat er gebeurd in de code is dat een lijst wordt weergegeven waarbij elke item i
 
 ## Daan🔧
 
+Ik heb onder andere gebruik gemaakt van de view transition API die in de les van Joost is voorgekomen. Ik heb voor deze pagina nog de standaard animatie gebruikt van de API maar toch laat ik hier nog even zien hoe ik dit heb gebruikt. Hieronder staat de javascript code die ik hier heb gebruikt om de API toe te kunnen passen, wat hier gebeurd is dat elke keer als er een pagina word ingeladen dat de ViewTransition word afgespeeld.
+
+```js
+    import { onNavigate } from '$app/navigation'
+
+    onNavigate((navigation) => {
+    if (!document.startViewTransition) return
+
+    return new Promise((resolve) => {
+        document.startViewTransition(async () => {
+            resolve()
+            await navigation.complete
+        })
+    })
+	})
+```
+
 ## Rick🔧
 
 ### Dynamic routing
